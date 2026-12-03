@@ -1,0 +1,10 @@
+$ python3 decoder.py demo_a 2D96 && python3 decoder.py demo_b 962D && PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH python -m pytest -q -p no:cacheprovider
+
+demo_speed: 90 km/h
+demo_tank_level: 75 %
+demo_speed: 90 km/h
+demo_tank_level: 75 %
+........                                                                 [100%]
+8 passed in 0.01s
+
+[exit code 0]

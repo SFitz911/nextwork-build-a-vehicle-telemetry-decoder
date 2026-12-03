@@ -1,0 +1,10 @@
+{
+  "name": "demo_b",
+  "note": "Same fictional signals, reversed byte order (tank byte first).",
+  "frame_length": 2,
+  "byte_order": "big",
+  "signals": [
+    {"name": "demo_speed", "offset": 1, "scale": 2, "unit": "km/h", "min": 0, "max": 300},
+    {"name": "demo_tank_level", "offset": 0, "scale": 0.5, "unit": "%", "min": 0, "max": 100}
+  ]
+}

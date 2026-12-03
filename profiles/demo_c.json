@@ -1,0 +1,11 @@
+{
+  "name": "demo_c",
+  "note": "Secret mission: a fictional temperature signal added only through JSON (signed byte, offset -40).",
+  "frame_length": 3,
+  "byte_order": "big",
+  "signals": [
+    {"name": "demo_speed", "offset": 0, "scale": 2, "unit": "km/h", "min": 0, "max": 300},
+    {"name": "demo_tank_level", "offset": 1, "scale": 0.5, "unit": "%", "min": 0, "max": 100},
+    {"name": "demo_coolant_temp", "offset": 2, "scale": 1, "offset_value": -40, "unit": "°C", "min": -40, "max": 215}
+  ]
+}
